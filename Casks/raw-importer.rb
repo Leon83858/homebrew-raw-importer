@@ -1,6 +1,6 @@
 cask "raw-importer" do
-  version "3.0.1"
-  sha256 "b9518c9cde3d5fd469b60f8664cc8dd82a763d2ccbd669df57dd52dc6a7ce5d0"
+  version "3.1.0"
+  sha256 "a6834fc88f437d1bbf55fc42ecd687d3c140cc03232dfbcfdee1e276812ecbac"
 
   url "https://github.com/Leon83858/RAW_Importer/releases/download/v#{version}/RAW.Importer_#{version}_Mac.dmg"
   name "RAW Importer"
